@@ -1,0 +1,56 @@
+{
+  "name": "@interchained/usdx",
+  "version": "0.1.0",
+  "description": "Typed HTTP client SDK for the USDx wallet API — balance engine, NowPayments deposits, ITC PSBT withdrawals, OTC rate",
+  "keywords": [
+    "usdx",
+    "wallet",
+    "crypto",
+    "interchained",
+    "nowpayments",
+    "psbt",
+    "blockchain",
+    "balance",
+    "atomic",
+    "redis"
+  ],
+  "homepage": "https://github.com/interchained/usdx-js",
+  "bugs": {
+    "url": "https://github.com/interchained/usdx-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/interchained/usdx-js.git"
+  },
+  "license": "GPL-3.0-or-later",
+  "author": "Interchained <dev@interchained.org>",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "check": "tsc --noEmit",
+    "prepublishOnly": "npm run check && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
